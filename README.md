@@ -190,20 +190,4 @@ Supabase Postgres      Private Supabase Storage
 item/status records    item photos
 ```
 
-**Still to do:** Make sure you can explain each technology, including partner-only access and private photo storage, and confirm the security setup before uploading real item photos.
 
-## Next steps
-
-1. Build the core item/photo/status flow first.
-2. If time remains before December 17, add the simple in-app reminder panel and separate toggles. Do not add push notifications or scheduled alerts.
-3. Demonstrate the working MVP to the partner and ask what works, what is confusing, and what they would change.
-4. Record that post-build feedback in general terms; do not put buyer names, addresses, contact details, or exact money details into AI tools.
-5. Apply partner feedback and any course-template requirements to the final spec before presenting it.
-
-## Evidence needed
-
-Stage 1 is complete: the partner is confirmed and you have a way to contact them. The deadline was reported as December 17.
-
-Stage 3 is drafted from both conversations. Add corrections if the partner's walkthrough differs from the current map. Stage 4's feature proposal has been reviewed, but the partner must still try the working MVP and give post-build feedback. Stage 5's stack is approved; secure partner-only access and private photo storage still need to be implemented and explained.
-
-The discovery notes and current workflow are drafted from both conversations. However, the time spent checking, exact income impact, and the reasons existing workarounds fall short have not been measured or confirmed. The partner liked the proposal and requested an optional reminder panel for items needing photos/listings, with separate toggles. Post-build MVP feedback is still required. The instructor approved the stack; private access and storage still need to be implemented safely. The exact Product 2 template is unavailable, so template-specific compliance remains unchecked.
