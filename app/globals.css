@@ -1,0 +1,77 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #e8e4dc;
+  background: #171918;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { border: 0; border-radius: 8px; background: #667968; color: #fff; padding: 10px 14px; cursor: pointer; }
+button:hover { background: #788b7b; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+input:not([type="checkbox"]), select { width: 100%; padding: 10px; border: 1px solid #656962; border-radius: 8px; background: #191c1a; color: #e8e4dc; }
+input[type="file"] { max-width: 100%; }
+label { display: grid; gap: 6px; font-weight: 600; }
+h1 { margin: 6px 0; font-size: clamp(2rem, 6vw, 3.2rem); }
+h2 { margin: 0 0 12px; }
+h3 { margin: 4px 0 8px; }
+p { line-height: 1.5; }
+.shell { max-width: 920px; margin: 0 auto; padding: 32px 20px 56px; }
+.top { position: relative; padding: 24px 4px; }
+.eyebrow { color: #c1af91; font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+.subhead { color: #c0c0ba; }
+.panel, .reminders, .item { margin: 16px 0; padding: 20px; border: 1px solid #3b403d; border-radius: 14px; background: #232725; }
+.reminders { display: flex; justify-content: space-between; align-items: center; gap: 20px; background: #302f2a; }
+.reminders p { margin: 0; }
+.reminder-lists { display: grid; gap: 8px; }
+.reminder-lists details { padding: 8px 10px; border: 1px solid #49473e; border-radius: 8px; }
+.reminder-lists summary { cursor: pointer; font-weight: 650; }
+.reminder-lists ul { margin: 8px 0 2px; padding-left: 22px; }
+.reminder-lists li { padding: 3px 0; }
+.reminder-lists li span, .notice, footer, .empty, .no-photo { color: #b6b8b2; }
+.switches { display: grid; gap: 8px; white-space: nowrap; }
+.switches label, .bulk-status-options label, .select-item { display: flex; align-items: center; gap: 6px; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.currency-input { display: flex; align-items: center; gap: 8px; padding-left: 10px; border: 1px solid #656962; border-radius: 8px; background: #191c1a; }
+.currency-input input { border: 0 !important; background: transparent !important; }
+.notice, footer { font-size: .85rem; }
+.message { color: #ffb4a9; }
+.sign-in { max-width: 500px; }
+.sign-in form { grid-template-columns: 1fr; }
+.account { display: flex; justify-content: flex-end; align-items: center; gap: 12px; color: #c0c0ba; }
+.secondary { background: #454b47; }
+.items { margin-top: 32px; }
+.items-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.items-heading h2 { margin: 0; }
+.items h2 span, .category-group > h3 span { color: #b6b8b2; font-size: .9rem; }
+.bulk-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.bulk-status-options { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px; border: 1px solid #3b403d; border-radius: 8px; }
+.bulk-status-options legend, .photo-editor legend { padding: 0 6px; color: #c1af91; font-weight: 700; }
+.bulk-status-options label { font-size: .85rem; }
+.category-group { margin: 24px 0; }
+.category-group > h3 { padding-bottom: 8px; border-bottom: 1px solid #3b403d; }
+.item { display: flex; align-items: flex-start; gap: 18px; }
+.select-item { white-space: nowrap; font-size: .85rem; }
+.photos { display: flex; width: 150px; min-height: 90px; gap: 6px; overflow-x: auto; }
+.photos img { width: 100px; height: 100px; border-radius: 8px; object-fit: cover; }
+.item-info { flex: 1; min-width: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions button { font-size: .85rem; }
+.delete-button { background: #8d4a43; }
+.delete-button:hover { background: #a45b52; }
+.edit-form { margin-top: 16px; padding-top: 16px; border-top: 1px solid #3b403d; }
+.photo-editor { display: flex; grid-column: 1 / -1; flex-wrap: wrap; gap: 12px; padding: 12px; border: 1px solid #3b403d; border-radius: 8px; }
+.editable-photo { display: grid; width: min(220px, 100%); gap: 8px; }
+.editable-photo img { width: 100%; height: 140px; border-radius: 8px; object-fit: cover; }
+.editable-photo label { display: flex; align-items: center; gap: 6px; font-size: .85rem; }
+footer { margin-top: 32px; }
+@media (max-width: 680px) {
+  .reminders, .item { flex-direction: column; align-items: stretch; }
+  .items-heading { align-items: flex-start; flex-direction: column; }
+  .bulk-actions { width: 100%; }
+  form { grid-template-columns: 1fr; }
+  .photos { width: 100%; }
+  .account { margin-bottom: 16px; }
+}
