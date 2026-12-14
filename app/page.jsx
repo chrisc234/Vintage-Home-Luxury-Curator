@@ -96,7 +96,16 @@ export default function ResellerInventoryPage() {
       setUser(currentUser);
       if (!currentUser) {
         setItems([]);
-        setLoading(false);
+        setLoading(true);
+        try {
+          const { error } = await supabase.auth.signInAnonymously();
+          if (error) throw error;
+        } catch (error) {
+          if (active) {
+            setNotice(`Could not open private inventory: ${getErrorMessage(error)}`);
+            setLoading(false);
+          }
+        }
         return;
       }
 
@@ -121,7 +130,8 @@ export default function ResellerInventoryPage() {
       }
     });
 
-    const { data: authListener } = supabase.auth.onAuthStateChange((_event, session) => {
+    const { data: authListener } = supabase.auth.onAuthStateChange((event, session) => {
+      if (event === "INITIAL_SESSION") return;
       const currentUser = session?.user || null;
       window.setTimeout(() => {
         void refreshSession(currentUser);
@@ -361,39 +371,6 @@ export default function ResellerInventoryPage() {
     }
   }
 
-  async function signIn(event) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const email = String(new FormData(form).get("email") || "").trim();
-    setBusy(true);
-    setNotice("");
-    try {
-      const { error } = await requireClient().auth.signInWithOtp({
-        email,
-        options: { emailRedirectTo: `${window.location.origin}/` },
-      });
-      if (error) throw error;
-      setNotice("Check your email for the secure sign-in link.");
-      form.reset();
-    } catch (error) {
-      setNotice(`Could not send the sign-in link: ${getErrorMessage(error)}`);
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  async function signOut() {
-    setBusy(true);
-    try {
-      const { error } = await requireClient().auth.signOut();
-      if (error) throw error;
-    } catch (error) {
-      setNotice(`Could not sign out: ${getErrorMessage(error)}`);
-    } finally {
-      setBusy(false);
-    }
-  }
-
   function changeReminder(field, value) {
     const updated = { ...reminders, [field]: value };
     setReminders(updated);
@@ -418,12 +395,7 @@ export default function ResellerInventoryPage() {
   return (
     <main className="shell">
       <header className="top">
-        {user && (
-          <div className="account">
-            <span>{user.email}</span>
-            <button type="button" className="secondary" onClick={signOut} disabled={busy}>Sign out</button>
-          </div>
-        )}
+        {user && <div className="account"><span>Private inventory on this browser</span></div>}
         <p className="eyebrow">INVENTORY ORGANIZER</p>
         <h1>Keep each item together.</h1>
         <p className="subhead">Track photos and listings in one place.</p>
@@ -431,14 +403,10 @@ export default function ResellerInventoryPage() {
 
       {!user ? (
         <section className="panel sign-in">
-          <h2>Sign in</h2>
-          <p>Enter your email and we’ll send you a secure sign-in link.</p>
-          <form onSubmit={signIn}>
-            <label>Email address<input name="email" type="email" autoComplete="email" required /></label>
-            <button type="submit" disabled={busy || loading || !supabase}>Email me a sign-in link</button>
-          </form>
-          {loading && <p className="notice">Checking sign-in…</p>}
-          {notice && <p className="message" role="status">{notice}</p>}
+          <h2>Opening your private inventory</h2>
+          {loading
+            ? <p className="notice">Connecting securely…</p>
+            : <p className="message" role="status">{notice || "Could not start a private session."}</p>}
         </section>
       ) : (
         <>
