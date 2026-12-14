@@ -120,9 +120,9 @@ export default function ResellerInventoryPage() {
       }
     };
 
-    supabase.auth.getUser().then(({ data, error }) => {
+    supabase.auth.getSession().then(({ data, error }) => {
       if (error) throw error;
-      return refreshSession(data.user);
+      return refreshSession(data.session?.user || null);
     }).catch((error) => {
       if (active) {
         setNotice(`Could not check your sign-in: ${getErrorMessage(error)}`);
