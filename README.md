@@ -16,11 +16,9 @@ Online reselling organizer
 | Partner's name and business details protected | Complete | Keep their name and private details out of the AI tool and repo. |
 | Due date | Reported | You said the project is due December 17; confirm with the instructor if this is an extension or changed deadline. |
 
-**Current scope:** A solo online reseller of clothing, shoes, furniture, collectibles, and other found items. “Vintage, Home & Luxury Curator” is a project pseudonym, not a confirmed business name.
 
 ## Stage 2: Discovery debrief
 
-**Status:** Notes captured; a few details still need confirmation
 
 ### Confirmed goals
 
@@ -52,7 +50,6 @@ When the reseller is keeping track of a growing collection of items they find an
 - Why doesn't the notebook solve tracking by itself? It records item names, photo status, and prices, but notebooks fill up and need to be replaced; the partner still sometimes has to re-check.
 - Why does the process become hard to sustain as the collection grows? The partner has to manually organize photos and keep notebook records current as inventory increases. The current methods take ongoing effort and do not scale well for a growing collection. This is the deepest cause supported by the partner's answers; they have not identified a deeper reason.
 
-The partner confirmed that the problem statement describes their experience. The Five Whys chain is complete to the deepest cause supported by discovery; it does not invent a deeper personal reason.
 
 ### Three recent examples
 
@@ -86,20 +83,6 @@ The partner confirmed that the problem statement describes their experience. The
 
 An easier way to organize existing and new photos and keep track of items.
 
-### What is still unknown
-
-- How often items or listings are forgotten and how long each remains unnoticed.
-- What an effective reminder or "shove" looks like for the partner.
-- How the spreadsheet is used, if at all, and what information it contains.
-- What the partner means by keeping "things together."
-- How long one item takes from finding to listing.
-- How titles, descriptions, sizes, conditions, and prices are researched or written.
-- How items are tracked across eBay, Etsy, and Facebook Marketplace.
-- How sold, pending, and unsold items are tracked.
-- How furniture differs from clothing and jewelry in listing and fulfillment.
-- How many items are waiting to be listed.
-- How much time is spent checking and whether any actual sales or item value have been lost. The partner described value/sales loss as a risk, not a confirmed loss.
-- Whether the partner wants their real name or business name included in the project.
 
 ## Stage 3: Workflow map
 
@@ -190,4 +173,6 @@ Supabase Postgres      Private Supabase Storage
 item/status records    item photos
 ```
 
+## Demo
+https://vintage-home-luxury-curator-cktg.vercel.app/
 
