@@ -97,7 +97,7 @@ STORE PHOTO IN GENERAL ALBUM  <-- painful: mixed with all other item types
 FORGET / TRY TO REMEMBER ITEM STATUS  <-- painful: unsure if photographed or listed
    |
    v
-RESEARCH OR CREATE LISTING DETAILS  <-- method not fully known
+RESEARCH OR CREATE LISTING DETAILS  
    |
    v
 POST ON eBay / Etsy / FACEBOOK MARKETPLACE
@@ -109,7 +109,7 @@ BUYER CONTACTS PARTNER
 IN-PERSON PICKUP OR UPS SHIPMENT
    |
    v
-MARK SOLD / RELIST / ARCHIVE  <-- method not fully known
+MARK SOLD / RELIST / ARCHIVE  
 ```
 
 ## Stage 4: Features and benefits
@@ -129,7 +129,7 @@ These match the partner's stated wish for better photo organization and item tra
 - **Sold, pickup, and shipping status:** Could show what still needs to be handed off or shipped.
 - **Unsold-item follow-up:** Could make items that need another listing attempt easier to notice.
 - **Batch photo organization:** Could make it less overwhelming to process many newly acquired items.
-- **Email login
+-   Email login
 ### Not doing
 
 - Marketplace login or automatic cross-posting.
