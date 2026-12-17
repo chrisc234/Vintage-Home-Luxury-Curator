@@ -4,7 +4,6 @@ Online reselling organizer
 
 ## Stage 1: Partner and scope
 
-**Status:** Complete
 
 | Checklist item | Status | Notes |
 |---|---|---|
@@ -131,16 +130,13 @@ These match the partner's stated wish for better photo organization and item tra
 - **Sold, pickup, and shipping status:** Could show what still needs to be handed off or shipped.
 - **Unsold-item follow-up:** Could make items that need another listing attempt easier to notice.
 - **Batch photo organization:** Could make it less overwhelming to process many newly acquired items.
-
+- **Email login
 ### Not doing
 
 - Marketplace login or automatic cross-posting.
 - Buyer information, payments, or banking details.
 - Shipping labels, accounting, or direct buyer messaging.
-- email login
 **Partner feedback:** They liked the proposed MVP features and requested optional prompts for items needing photos and items needing listings, with a separate on/off choice for each. The requested behavior is captured above. Treat it as a stretch feature after the core MVP works.
-
-**Partner-readable solution brief:** [partner-solution-brief.md](./partner-solution-brief.md). The partner reviewed the proposed features; obtain feedback again after they try the working MVP.
 
 ## Stage 5: Tech stack and architecture
 
