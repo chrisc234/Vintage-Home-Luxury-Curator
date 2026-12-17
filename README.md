@@ -7,7 +7,7 @@ Online Reselling Organizer
 
 | Checklist item | Status | Notes |
 |---|---|---|
-| Real partner confirmed | Complete | A friend who resells clothing, shoes, jewelry, and furniture. |
+| Partner confirmed | Complete | A friend who resells clothing, shoes, jewelry, and furniture. |
 | Partner runs the activity | Complete | They source, photograph, and list items themselves. |
 | Reachable twice | Complete | I have my own way to contact them. |
 | Repeating work | Complete | Items are found and listed regularly. |
