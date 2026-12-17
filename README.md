@@ -1,5 +1,5 @@
 # Vintage-Home-Luxury-Curator
-Online reselling organizer 
+Online Reselling Organizer 
 # Partner Discovery Status
 
 ## Stage 1: Partner and scope
@@ -9,11 +9,10 @@ Online reselling organizer
 |---|---|---|
 | Real partner confirmed | Complete | A friend who resells clothing, shoes, jewelry, and furniture. |
 | Partner runs the activity | Complete | They source, photograph, and list items themselves. |
-| Reachable twice | Complete | You have your own way to contact them. |
+| Reachable twice | Complete | I have my own way to contact them. |
 | Repeating work | Complete | Items are found and listed regularly. |
-| Partner conversations | Complete | You confirmed that both conversations have happened. |
+| Partner conversations | Complete |
 | Partner's name and business details protected | Complete | Keep their name and private details out of the AI tool and repo. |
-| Due date | Reported | You said the project is due December 17; confirm with the instructor if this is an extension or changed deadline. |
 
 
 ## Stage 2: Discovery debrief
