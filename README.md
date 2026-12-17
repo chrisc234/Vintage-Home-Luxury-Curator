@@ -86,10 +86,6 @@ An easier way to organize existing and new photos and keep track of items.
 
 ## Stage 3: Workflow map
 
-**Status:** Workflow map drafted from both conversations; exact research and post-sale steps remain unknown
-
-The map needs a repeatable item-level workflow and post-listing steps.
-
 ```text
 FIND / ACQUIRE ITEM
    |
@@ -118,11 +114,8 @@ IN-PERSON PICKUP OR UPS SHIPMENT
 MARK SOLD / RELIST / ARCHIVE  <-- method not fully known
 ```
 
-The core workflow is confirmed. Any later details about research, relisting, or post-sale tracking can be added as follow-up observations without changing the main painful steps.
-
 ## Stage 4: Features and benefits
 
-**Status:** Proposal reviewed; post-build MVP feedback pending
 
 ### MVP
 
@@ -144,21 +137,19 @@ These match the partner's stated wish for better photo organization and item tra
 - Marketplace login or automatic cross-posting.
 - Buyer information, payments, or banking details.
 - Shipping labels, accounting, or direct buyer messaging.
-
+- email login
 **Partner feedback:** They liked the proposed MVP features and requested optional prompts for items needing photos and items needing listings, with a separate on/off choice for each. The requested behavior is captured above. Treat it as a stretch feature after the core MVP works.
 
 **Partner-readable solution brief:** [partner-solution-brief.md](./partner-solution-brief.md). The partner reviewed the proposed features; obtain feedback again after they try the working MVP.
 
 ## Stage 5: Tech stack and architecture
 
-**Status:** Drafted; instructor approved the selected stack
-
 - **Front end:** Next.js responsive web app to add items and review their photos/status.
-- **Back end:** Next.js API routes to handle item and status requests.
+- **Back end:**  Supabase, called directly from the browser with supabase-js. It handles sign-in, item and status requests, and photo storage.
 - **Data:** Supabase Postgres for item records and statuses; private Supabase Storage for photos.
-- **Access control:** Partner-only app access and database/storage policies are needed so uploaded inventory photos are not public. This is separate from marketplace logins, which are out of scope.
+- **Access control:** Anonymous Supabase sign-in gives each browser a private session, and database and storage policies keep items and photos private to that session, so photos are not public. This is separate from marketplace logins, which are out of scope.
 - **Hosting:** Vercel for the Next.js app.
-- **Outside services:** iPhone photo upload; eBay, Etsy, and Facebook Marketplace remain manually used and are not integrated in the MVP.
+- **Outside services:** eBay, Etsy, and Facebook Marketplace remain manually used and are not integrated in the MVP.
 - **Course approval:** Instructor approved Next.js, Supabase, and Vercel.
 - **Build order:** item records and list; photo upload linked to each item; photographed/listed statuses; partner testing and revision.
 
@@ -166,11 +157,14 @@ These match the partner's stated wish for better photo organization and item tra
 iPhone browser
     |
     v
-Vercel: Next.js web app + API routes
-    |                         |
-    v                         v
-Supabase Postgres      Private Supabase Storage
-item/status records    item photos
+Vercel: hosts the Next.js web app
+    |
+    |  direct calls from the browser (supabase-js)
+    v
+Supabase
+    |-- Auth: anonymous sign-in
+    |-- Postgres: item/status records
+    '-- Private Storage: item photos
 ```
 
 ## Demo
